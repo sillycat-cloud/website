@@ -1,4 +1,5 @@
 import { Fragment } from 'react'
+import { Link } from 'react-router-dom'
 import { useI18n } from '../i18n/I18nProvider'
 
 const NODE_KEYS = ['you', 'cf', 'pi', 'back'] as const
@@ -32,6 +33,7 @@ export default function PipesDiagram() {
       </div>
 
       <p className="sc-p sc-pipes-foot">{t('pipes.foot')}</p>
+      <Link className="sc-link sc-more-link" to="/how-it-works">{t('pipes.more')}</Link>
     </section>
   )
 }

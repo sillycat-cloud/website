@@ -11,7 +11,11 @@ export const ThemeContext = createContext<ThemeContextType>({
 })
 
 export function useThemeProvider() {
-  const [isDark, setIsDark] = useState<boolean>(() => localStorage.getItem('theme') === 'dark')
+  const [isDark, setIsDark] = useState<boolean>(() => {
+    const stored = localStorage.getItem('theme')
+    if (stored) return stored === 'dark'
+    return window.matchMedia?.('(prefers-color-scheme: dark)').matches ?? false
+  })
 
   useEffect(() => {
     localStorage.setItem('theme', isDark ? 'dark' : 'light')

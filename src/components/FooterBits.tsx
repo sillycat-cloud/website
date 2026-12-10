@@ -1,3 +1,4 @@
+import { Link } from 'react-router-dom'
 import { useI18n } from '../i18n/I18nProvider'
 import piskelCat from '../assets/piskel-cat.png'
 
@@ -30,6 +31,12 @@ export function Footer() {
           <a className="sc-link" href="https://github.com/sillycat-cloud" target="_blank" rel="noreferrer">{t('footer.col2Github')}</a>
           <a className="sc-link" href="https://discord.gg/sZxmbu4ZrG" target="_blank" rel="noreferrer">{t('footer.col2Discord')}</a>
           <a className="sc-link" href="https://soggy.cat" target="_blank" rel="noreferrer">{t('footer.col2Soggy')}</a>
+        </div>
+        <div className="sc-footer-col">
+          <span className="sc-eyebrow">{t('footer.pagesEyebrow')}</span>
+          <Link className="sc-link" to="/how-it-works">{t('footer.pagesHow')}</Link>
+          <Link className="sc-link" to="/about">{t('footer.pagesAbout')}</Link>
+          <Link className="sc-link" to="/privacy">{t('footer.pagesPrivacy')}</Link>
         </div>
         <div className="sc-footer-col">
           <span className="sc-eyebrow">{t('footer.col3Eyebrow')}</span>

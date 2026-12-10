@@ -1,19 +1,22 @@
 {
   "nav": {
     "beta": "BÊTA",
-    "what": "c'est quoi ce truc",
     "how": "comment ça marche",
     "faq": "faq",
     "discord": "discord",
     "themeLight": "Clair",
     "themeDark": "Sombre",
     "themeAriaLabel": "Changer de thème",
-    "langAriaLabel": "Changer de langue"
+    "langAriaLabel": "Changer de langue",
+    "home": "accueil",
+    "about": "à propos",
+    "menu": "Menu",
+    "menuClose": "Fermer"
   },
   "hero": {
     "eyebrow": "SILLYCAT CLOUD · v0.2 · GROS WIP",
     "titleHtml": "un cloud <span class=\"sc-underline\">stupide</span><br/>fait par une seule personne<br/>avec une <em>migraine</em>.",
-    "lede": "les fichiers passent par des trucs cloudflare, puis atterrissent sur un vrai serveur debian que je gère moi-même. d'une manière ou d'une autre, ils reviennent. c'est tout le concept. pas généré par IA (en général).",
+    "lede": "les fichiers passent par des trucs cloudflare, puis atterrissent sur un vrai serveur debian que je gère moi-même. et bizarrement, ils reviennent. c'est tout le concept. généré par IA en grande partie, malheureusement :C",
     "waitlistEyebrow": "vérifier + s'inscrire",
     "joinWaitlist": "Rejoindre la liste d'attente",
     "ctaNoteReady": "c'est bon, t'es prêt >:DD",
@@ -32,11 +35,24 @@
     "lede": "rien ici n'est en production pour le moment. c'est ce que je suis en train de construire.",
     "foot": "l'hébergement de serveurs de jeu, c'est quasiment pareil, sauf que ça utilise pterodactyl. je vais peut-être remplacer pterodactyl par un truc que j'aurai écrit moi-même, j'ai pas décidé.",
     "nodes": {
-      "you":    { "label": "toi",           "sub": "upload un fichier" },
-      "cf":     { "label": "cloudflare",    "sub": "des trucs cloudflare" },
-      "pi":     { "label": "serveur debian",  "sub": "un vrai, cette fois" },
-      "back":   { "label": "retour vers toi","sub": "avec un peu de chance" }
-    }
+      "you": {
+        "label": "toi",
+        "sub": "upload un fichier"
+      },
+      "cf": {
+        "label": "cloudflare",
+        "sub": "des trucs cloudflare"
+      },
+      "pi": {
+        "label": "serveur debian",
+        "sub": "un vrai, cette fois"
+      },
+      "back": {
+        "label": "retour vers toi",
+        "sub": "avec un peu de chance"
+      }
+    },
+    "more": "lire la version longue →"
   },
   "discord": {
     "eyebrow": "MISES À JOUR · MEMES · CRIS CONTRE LES BUGS",
@@ -51,12 +67,30 @@
     "eyebrow": "FAQ",
     "heading": "questions plus ou moins fréquentes.",
     "items": [
-      { "q": "C'est quoi Silly Cat Cloud ?",              "a": "un fournisseur / service de cloud très stupide et lié aux chats, j'imagine. j'étais au hasard en train de m'ennuyer un jour et j'ai pensé à faire un cloud stupide. et voilà." },
-      { "q": "Est-ce que ça va être bien ?",              "a": "pour l'instant c'est pas du tout fini, donc j'en sais vraiment rien. c'est mon tout premier gros projet donc je sais pas trop ce que je fais parfois. mais ce sera le meilleur que je peux faire j'imagine." },
-      { "q": "Ça va être gratuit ?",                      "a": "très probablement. j'aime pas trop les paywalls vu qu'en général ils sont très chers. du coup je ferai ce que je peux avec les offres gratuites j'imagine (sauf pour le domaine bien sûr)." },
-      { "q": "T'as travaillé toute la journée à écrir ça ?","a": "ouais, et j'ai mal à la tête." },
-      { "q": "Quand est-ce que ça sort ?",                "a": "soit quand j'ai le temps, soit à la date que j'annoncerai dans le mail de la liste d'attente. le plus tard des deux, probablement." },
-      { "q": "pourquoi ça s'appelle sillycat",            "a": "parce que la photo de profil d'origine vient de soggy.cat et c'est, objectivement, un chat stupide. on l'a modifiée pour le mode clair/sombre et on a ajouté un halo flou pour le clair. c'est ça toute l'étendue de l'exercice de branding." }
+      {
+        "q": "C'est quoi Silly Cat Cloud ?",
+        "a": "un fournisseur / service de cloud très stupide et lié aux chats, j'imagine. j'étais au hasard en train de m'ennuyer un jour et j'ai pensé à faire un cloud stupide. et voilà."
+      },
+      {
+        "q": "Est-ce que ça va être bien ?",
+        "a": "pour l'instant c'est pas du tout fini, donc j'en sais vraiment rien. c'est mon tout premier gros projet donc je sais pas trop ce que je fais parfois. mais ce sera le meilleur que je peux faire j'imagine."
+      },
+      {
+        "q": "Ça va être gratuit ?",
+        "a": "très probablement. j'aime pas trop les paywalls vu qu'en général ils sont très chers. du coup je ferai ce que je peux avec les offres gratuites j'imagine (sauf pour le domaine bien sûr)."
+      },
+      {
+        "q": "T'as travaillé toute la journée à écrir ça ?",
+        "a": "ouais, et j'ai mal à la tête."
+      },
+      {
+        "q": "Quand est-ce que ça sort ?",
+        "a": "soit quand j'ai le temps, soit à la date que j'annoncerai dans le mail de la liste d'attente. le plus tard des deux, probablement."
+      },
+      {
+        "q": "pourquoi ça s'appelle sillycat",
+        "a": "parce que la photo de profil d'origine vient de soggy.cat et c'est, objectivement, un chat stupide. on l'a modifiée pour le mode clair/sombre et on a ajouté un halo flou pour le clair. c'est ça toute l'étendue de l'exercice de branding."
+      }
     ]
   },
   "pfp": {
@@ -72,7 +106,11 @@
     "col2Soggy": "soggy.cat (pfp)",
     "col3Eyebrow": "STATUT",
     "col3Body": "tout ce qui existe est en ligne :D",
-    "bottom": "© 2026 · pas généré par IA (en général) · merci d'avoir lu jusqu'ici >:DD"
+    "bottom": "© 2026 · généré par IA en grande partie, malheureusement :C · merci d'avoir lu jusqu'ici >:DD",
+    "pagesEyebrow": "PAGES",
+    "pagesHow": "comment ça marche",
+    "pagesAbout": "à propos",
+    "pagesPrivacy": "confidentialité"
   },
   "lang": {
     "menuHead": "langue",
@@ -80,5 +118,248 @@
     "unavailableBody": "seuls l'anglais + le français sont traduits pour l'instant. le reste est sur la to-do list (ou ouvert à qui veut bien aider). tu peux rester en {current} — rien n'a changé.",
     "unavailableContribute": "aider à traduire sur crowdin",
     "unavailableDismiss": "ok, d'accord"
+  },
+  "how": {
+    "title": "comment ça marche",
+    "eyebrow": "COMMENT ÇA MARCHE · LA VERSION LONGUE",
+    "heading": "où vont vraiment tes fichiers.",
+    "lede": "la page d'accueil a le schéma, cette page a les mots. rien n'est encore vraiment en production, donc lis ça comme \"comment c'est censé marcher\".",
+    "stepsEyebrow": "HÉBERGEMENT DE FICHIERS",
+    "stepsHeading": "le trajet d'un fichier, étape par étape.",
+    "steps": [
+      {
+        "n": "01",
+        "title": "tu envoies un fichier",
+        "body": "tu choisis un fichier et tu l'envoies. c'est tout ce que t'as à faire. tout ce qui suit, c'est mon problème."
+      },
+      {
+        "n": "02",
+        "title": "il passe par cloudflare",
+        "body": "cloudflare est devant tout. il s'occupe du DNS, cache où se trouve vraiment le serveur, et bloque le trafic poubelle avant qu'il arrive jusqu'à moi. il peut sûrement faire plus, mais je l'ai pas encore configuré."
+      },
+      {
+        "n": "03",
+        "title": "il arrive sur le serveur debian",
+        "body": "le fichier atterrit sur un vrai serveur debian que je gère et entretiens moi-même. plus de raspberry pi, un vrai ordi. il stocke le fichier et le garde."
+      },
+      {
+        "n": "04",
+        "title": "il te revient",
+        "body": "quand toi (ou la personne avec qui tu l'as partagé) demandes le fichier, il reprend les mêmes tuyaux dans l'autre sens : serveur, cloudflare, toi. avec un peu de chance."
+      }
+    ],
+    "gameEyebrow": "SERVEURS DE JEU",
+    "gameHeading": "mêmes tuyaux, autre panel.",
+    "gameBody": "les serveurs de jeu passent à peu près par le même chemin, sauf que côté serveur ça tourne sous pterodactyl, un panel pour lancer, arrêter et gérer des serveurs de jeu. je le remplacerai peut-être un jour par un panel fait maison. pas encore décidé, me prends pas au mot.",
+    "statusEyebrow": "CE QUI EST VRAIMENT FAIT",
+    "status": [
+      {
+        "label": "site web : en ligne",
+        "tone": "lime"
+      },
+      {
+        "label": "hébergement de fichiers : en cours",
+        "tone": "yellow"
+      },
+      {
+        "label": "serveurs de jeu : en cours",
+        "tone": "yellow"
+      },
+      {
+        "label": "vps gratuit : prévu",
+        "tone": "yellow"
+      },
+      {
+        "label": "sommeil : cassé",
+        "tone": "rose"
+      }
+    ],
+    "vpsEyebrow": "VPS · PLUS TARD",
+    "vpsHeading": "des petits serveurs gratuits, un jour.",
+    "vpsBody": "je prévois aussi des petits VPS : des serveurs virtuels où t'as ton propre shell. pas encore de date de sortie. le gratuit, c'est le principal, le payant a juste un peu plus de place.",
+    "plans": [
+      {
+        "name": "Free",
+        "price": "0 $",
+        "per": "pour toujours (en gros)",
+        "specs": [
+          "3 Go de RAM",
+          "20 Go de SSD"
+        ],
+        "body": "le principal. vraiment gratuit, pas besoin de carte.",
+        "featured": true
+      },
+      {
+        "name": "Silly+",
+        "price": "0,99 $",
+        "per": "/ mois",
+        "specs": [
+          "4 Go de RAM",
+          "30 Go de SSD"
+        ],
+        "body": "un peu plus de place, pour le prix de presque rien."
+      }
+    ],
+    "vpsNote": "les specs et les prix peuvent encore changer avant la sortie. rejoindre la liste d'attente ne te coûte rien.",
+    "ctaWaitlist": "Rejoindre la liste d'attente",
+    "ctaAbout": "qui gère tout ça ?"
+  },
+  "about": {
+    "title": "à propos",
+    "eyebrow": "À PROPOS DE NOUS (C'EST UNE SEULE PERSONNE)",
+    "heading": "salut, moi c'est lamp.",
+    "lede": "je fais sillycat.cloud, et à peu près tout le reste sur ce site. le \"nous\", c'est moi et un chat.",
+    "story": [
+      "je code des trucs pour le fun, surtout en python, react et c#, et j'utilise ce dont le projet a besoin (js, lua, powershell, bash, etc.). j'auto-héberge aussi plein de services et de petits sites, parce que j'aime coder et j'aime avoir la machine sur laquelle tout tourne.",
+      "sillycat.cloud a commencé parce que je m'ennuyais un jour et je me suis dit qu'un fournisseur cloud un peu débile, ce serait drôle. puis j'ai continué. c'est mon premier gros projet, donc j'apprends beaucoup sur le tas.",
+      "j'ai aussi une petite chaîne youtube. le pseudo, c'est mon ancien pseudo un peu gênant, et je le change pas, sinon faudrait le changer partout."
+    ],
+    "factsEyebrow": "EN BREF",
+    "facts": [
+      {
+        "label": "nom",
+        "value": "Lamp (lampyt)"
+      },
+      {
+        "label": "langages",
+        "value": "Python / C# / React / Astro"
+      },
+      {
+        "label": "chat",
+        "value": "Salma"
+      },
+      {
+        "label": "label",
+        "value": "Lamp Studios"
+      },
+      {
+        "label": "serveurs",
+        "value": "auto-hébergés, sous debian"
+      }
+    ],
+    "salmaEyebrow": "LE VRAI CHAT",
+    "salmaHeading": "voici salma.",
+    "salmaBody": "salma est une chatte écaille de tortue noire. elle est un peu timide (moins qu'avant) et n'a jamais aidé avec les serveurs. elle est le chat de sillycat en esprit seulement, le chat du logo vient de soggy.cat.",
+    "studioEyebrow": "LAMP STUDIOS",
+    "studioHeading": "les autres trucs que je fais.",
+    "studioBody": "lamp studios, c'est le nom sous lequel je range mes projets. c'est un hobby, pas une entreprise déclarée, juste un petit label rigolo :3",
+    "projects": [
+      {
+        "name": "sillycat.cloud",
+        "tag": "en cours",
+        "body": "t'es ici. du cloud auto-hébergé un peu débile, branché avec des tuyaux."
+      },
+      {
+        "name": "LmpBot",
+        "tag": "actif",
+        "body": "mon bot discord, fait avec discord.js. il a un salon piège qui bannit automatiquement quiconque y poste, et ça marche bien mieux que prévu.",
+        "href": "https://lmpbot-invite.vercel.app/",
+        "linkLabel": "l'inviter"
+      },
+      {
+        "name": "MeowBot",
+        "tag": "bot",
+        "body": "un autre de mes bots discord. oui, il y a un thème."
+      },
+      {
+        "name": "LampTools",
+        "tag": "outils",
+        "body": "des outils, faits par lamp. le nom fait presque tout le boulot."
+      },
+      {
+        "name": "onlycats.info",
+        "tag": "blague",
+        "body": "un projet pour rire. le nom de domaine, c'est la blague."
+      },
+      {
+        "name": "lamps-dev.dev",
+        "tag": "portfolio",
+        "body": "mon portfolio, avec tous les autres projets, un blog et une page /now.",
+        "href": "https://www.lamps-dev.dev/",
+        "linkLabel": "lamps-dev.dev"
+      }
+    ],
+    "linksEyebrow": "AILLEURS",
+    "linksHeading": "me trouver.",
+    "links": [
+      {
+        "label": "portfolio",
+        "handle": "lamps-dev.dev",
+        "href": "https://www.lamps-dev.dev/"
+      },
+      {
+        "label": "lamp studios",
+        "handle": "studio.lamps-dev.dev",
+        "href": "https://studio.lamps-dev.dev/"
+      },
+      {
+        "label": "github",
+        "handle": "lamps-dev",
+        "href": "https://github.com/lamps-dev"
+      },
+      {
+        "label": "youtube",
+        "handle": "@ilovelampadaire",
+        "href": "https://youtube.com/@ilovelampadaire"
+      },
+      {
+        "label": "mastodon",
+        "handle": "@lampyt",
+        "href": "https://mastodon.social/@lampyt"
+      },
+      {
+        "label": "bluesky",
+        "handle": "lamps-dev",
+        "href": "https://bsky.app/profile/lamps-dev.bsky.social"
+      },
+      {
+        "label": "discord",
+        "handle": "serveur sillycat",
+        "href": "https://discord.gg/sZxmbu4ZrG"
+      }
+    ],
+    "aiNote": "à propos de l'IA : la plupart de ce site a été écrit avec de l'IA, malheureusement :C. j'essaie d'en faire plus moi-même à partir de maintenant."
+  },
+  "privacy": {
+    "title": "confidentialité",
+    "eyebrow": "CONFIDENTIALITÉ · MISE À JOUR LE 10 DÉC. 2026",
+    "heading": "la confidentialité, en clair.",
+    "lede": "il n'y a pas de comptes ici et je ne vends rien sur toi. voilà tout ce qui, sur ce site, touche à tes données.",
+    "items": [
+      {
+        "title": "vercel web analytics",
+        "body": "compte les pages vues pour savoir si quelqu'un passe vraiment. pas de cookies, et je vois seulement des totaux (quelles pages, à peu près quel pays, quel navigateur), pas qui tu es."
+      },
+      {
+        "title": "cloudflare turnstile",
+        "body": "la vérif \"t'es humain ?\" sur la liste d'attente. cloudflare analyse des signaux de ton navigateur pour décider. ces données vont chez cloudflare, pas chez moi."
+      },
+      {
+        "title": "tally (le formulaire de la liste d'attente)",
+        "body": "si tu rejoins la liste d'attente, ce que tu tapes dans le formulaire (comme ton e-mail) est stocké par tally, et je peux le voir. je m'en sers seulement pour te prévenir quand ça sort."
+      },
+      {
+        "title": "google fonts",
+        "body": "les polices sont chargées depuis google fonts, donc ton navigateur fait une requête à google (qui voit donc ton adresse IP)."
+      },
+      {
+        "title": "la bannière keep android open",
+        "body": "un petit script de bannière de keepandroidopen.org se charge sur chaque page. il vient de leur serveur, donc ils voient aussi cette requête."
+      },
+      {
+        "title": "ton propre navigateur",
+        "body": "ton thème et ta langue sont enregistrés dans le stockage local de ton navigateur. ils ne quittent jamais ton appareil."
+      }
+    ],
+    "deleteHeading": "tu veux qu'on supprime un truc ?",
+    "deleteBody": "demande-moi sur discord et je retire ton inscription de la liste d'attente. je suis pas avocat, c'est juste moi qui suis honnête sur ce qu'il y a sur la page.",
+    "deleteCta": "Demander sur Discord"
+  },
+  "notFound": {
+    "title": "404",
+    "eyebrow": "404 · PERDU DANS LES TUYAUX",
+    "heading": "cette page n'existe pas.",
+    "body": "ou alors elle est tombée d'un tuyau quelque part entre cloudflare et le serveur. dans tous les cas, elle est pas là.",
+    "cta": "Retour à l'accueil"
   }
 }

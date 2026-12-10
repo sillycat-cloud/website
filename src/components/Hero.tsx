@@ -21,7 +21,7 @@ export default function Hero() {
   }
 
   return (
-    <section className="sc-hero">
+    <section className="sc-hero" id="waitlist">
       <div className="sc-hero-bg" />
       <div className="sc-hero-inner">
         <div className="sc-hero-copy">

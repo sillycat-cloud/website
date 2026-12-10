@@ -1,25 +1,29 @@
 import { Analytics } from '@vercel/analytics/react'
+import { Route, Routes } from 'react-router-dom'
 import NavBar from './components/NavBar'
-import Hero from './components/Hero'
-import PipesDiagram from './components/PipesDiagram'
-import DiscordCTA from './components/DiscordCTA'
-import FAQ from './components/FAQ'
-import { PfpCredit, Footer } from './components/FooterBits'
+import { Footer } from './components/FooterBits'
+import ScrollManager from './components/ScrollManager'
 import UnavailableLangPopup from './components/UnavailableLangPopup'
+import HomePage from './pages/HomePage'
+import HowItWorksPage from './pages/HowItWorksPage'
+import AboutPage from './pages/AboutPage'
+import PrivacyPage from './pages/PrivacyPage'
+import NotFoundPage from './pages/NotFoundPage'
 
 function App() {
   return (
     <div className="sc-page" id="top">
+      <ScrollManager />
       <NavBar />
       <main>
-        <Hero />
-        <div id="what">
-          <PipesDiagram />
-        </div>
-        <DiscordCTA />
-        <FAQ />
+        <Routes>
+          <Route path="/" element={<HomePage />} />
+          <Route path="/how-it-works" element={<HowItWorksPage />} />
+          <Route path="/about" element={<AboutPage />} />
+          <Route path="/privacy" element={<PrivacyPage />} />
+          <Route path="*" element={<NotFoundPage />} />
+        </Routes>
       </main>
-      <PfpCredit />
       <Footer />
       <UnavailableLangPopup />
       <Analytics />
