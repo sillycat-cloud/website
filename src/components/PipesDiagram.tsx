@@ -1,7 +1,7 @@
 import { Fragment } from 'react'
 import { useI18n } from '../i18n/I18nProvider'
 
-const NODE_KEYS = ['you', 'anubis', 'cf', 'pi', 'back'] as const
+const NODE_KEYS = ['you', 'cf', 'pi', 'back'] as const
 type NodeKey = typeof NODE_KEYS[number]
 type NodeCopy = { label: string; sub: string }
 

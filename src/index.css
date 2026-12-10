@@ -315,7 +315,6 @@ body {
   min-width: 130px;
 }
 .sc-pipe-node.sc-pipe-you    { background: var(--sc-cream-2); }
-.sc-pipe-node.sc-pipe-anubis { background: var(--sc-peach-200); }
 .sc-pipe-node.sc-pipe-cf     { background: var(--sc-cyan); color: #06323B; }
 .sc-pipe-node.sc-pipe-pi     { background: var(--sc-teal-100); color: var(--sc-teal-900); }
 .sc-pipe-node.sc-pipe-back   { background: var(--sc-yellow); color: var(--sc-ink); }

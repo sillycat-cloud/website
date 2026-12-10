@@ -13,7 +13,7 @@
   "hero": {
     "eyebrow": "SILLYCAT CLOUD · v0.2 · GROS WIP",
     "titleHtml": "un cloud <span class=\"sc-underline\">stupide</span><br/>fait par une seule personne<br/>avec une <em>migraine</em>.",
-    "lede": "les fichiers passent par anubis, puis par des trucs cloudflare, puis atterrissent sur un vrai serveur debian que je gère moi-même. d'une manière ou d'une autre, ils reviennent. c'est tout le concept. pas généré par IA (en général).",
+    "lede": "les fichiers passent par des trucs cloudflare, puis atterrissent sur un vrai serveur debian que je gère moi-même. d'une manière ou d'une autre, ils reviennent. c'est tout le concept. pas généré par IA (en général).",
     "waitlistEyebrow": "vérifier + s'inscrire",
     "joinWaitlist": "Rejoindre la liste d'attente",
     "ctaNoteReady": "c'est bon, t'es prêt >:DD",
@@ -30,10 +30,9 @@
     "eyebrow": "COMMENT ÇA (VA) MARCHER",
     "heading": "le fichier passe par plein de tuyaux.",
     "lede": "rien ici n'est en production pour le moment. c'est ce que je suis en train de construire.",
-    "foot": "l'hébergement de serveurs de jeu, c'est quasiment pareil, sauf qu'il n'y a pas anubis et ça utilise pterodactyl. je vais peut-être remplacer pterodactyl par un truc que j'aurai écrit moi-même, j'ai pas décidé.",
+    "foot": "l'hébergement de serveurs de jeu, c'est quasiment pareil, sauf que ça utilise pterodactyl. je vais peut-être remplacer pterodactyl par un truc que j'aurai écrit moi-même, j'ai pas décidé.",
     "nodes": {
       "you":    { "label": "toi",           "sub": "upload un fichier" },
-      "anubis": { "label": "anubis",        "sub": "t'es un scraper ?" },
       "cf":     { "label": "cloudflare",    "sub": "des trucs cloudflare" },
       "pi":     { "label": "serveur debian",  "sub": "un vrai, cette fois" },
       "back":   { "label": "retour vers toi","sub": "avec un peu de chance" }
