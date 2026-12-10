@@ -13,7 +13,7 @@
   "hero": {
     "eyebrow": "SILLYCAT CLOUD · v0.2 · HEAVY WIP",
     "titleHtml": "a <span class=\"sc-underline\">silly</span> cloud<br/>built by one person<br/>with a <em>headache</em>.",
-    "lede": "files go through anubis, then some cloudflare stuff, then land on a raspberry pi sitting on my desk. somehow they come back. that's the whole pitch. not AI-generated (mostly).",
+    "lede": "files go through anubis, then some cloudflare stuff, then land on a real debian server i run myself. somehow they come back. that's the whole pitch. not AI-generated (mostly).",
     "waitlistEyebrow": "verify + join",
     "joinWaitlist": "Join Waitlist",
     "ctaNoteReady": "good to go >:DD",
@@ -35,7 +35,7 @@
       "you":    { "label": "you",          "sub": "upload a file" },
       "anubis": { "label": "anubis",       "sub": "are you a scraper?" },
       "cf":     { "label": "cloudflare",   "sub": "some cloudflare stuff" },
-      "pi":     { "label": "raspberry pi", "sub": "sitting on my desk" },
+      "pi":     { "label": "debian server", "sub": "a real one this time" },
       "back":   { "label": "back to you",  "sub": "with any luck" }
     }
   },
@@ -66,7 +66,7 @@
   },
   "footer": {
     "col1Eyebrow": "SILLYCAT.CLOUD",
-    "col1Body": "made with headaches by one person. hosted on a raspberry pi on a desk.",
+    "col1Body": "made with headaches by one person. hosted on a real debian server.",
     "col2Eyebrow": "LINKS",
     "col2Github": "github",
     "col2Discord": "discord",

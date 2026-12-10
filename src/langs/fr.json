@@ -13,7 +13,7 @@
   "hero": {
     "eyebrow": "SILLYCAT CLOUD · v0.2 · GROS WIP",
     "titleHtml": "un cloud <span class=\"sc-underline\">stupide</span><br/>fait par une seule personne<br/>avec une <em>migraine</em>.",
-    "lede": "les fichiers passent par anubis, puis par des trucs cloudflare, puis atterrissent sur un raspberry pi posé sur mon bureau. d'une manière ou d'une autre, ils reviennent. c'est tout le concept. pas généré par IA (en général).",
+    "lede": "les fichiers passent par anubis, puis par des trucs cloudflare, puis atterrissent sur un vrai serveur debian que je gère moi-même. d'une manière ou d'une autre, ils reviennent. c'est tout le concept. pas généré par IA (en général).",
     "waitlistEyebrow": "vérifier + s'inscrire",
     "joinWaitlist": "Rejoindre la liste d'attente",
     "ctaNoteReady": "c'est bon, t'es prêt >:DD",
@@ -35,7 +35,7 @@
       "you":    { "label": "toi",           "sub": "upload un fichier" },
       "anubis": { "label": "anubis",        "sub": "t'es un scraper ?" },
       "cf":     { "label": "cloudflare",    "sub": "des trucs cloudflare" },
-      "pi":     { "label": "raspberry pi",  "sub": "posé sur mon bureau" },
+      "pi":     { "label": "serveur debian",  "sub": "un vrai, cette fois" },
       "back":   { "label": "retour vers toi","sub": "avec un peu de chance" }
     }
   },
@@ -66,7 +66,7 @@
   },
   "footer": {
     "col1Eyebrow": "SILLYCAT.CLOUD",
-    "col1Body": "fait à coups de migraines par une seule personne. hébergé sur un raspberry pi posé sur un bureau.",
+    "col1Body": "fait à coups de migraines par une seule personne. hébergé sur un vrai serveur debian.",
     "col2Eyebrow": "LIENS",
     "col2Github": "github",
     "col2Discord": "discord",
