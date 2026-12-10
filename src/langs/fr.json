@@ -13,7 +13,7 @@
   "hero": {
     "eyebrow": "SILLYCAT CLOUD · v0.2 · GROS WIP",
     "titleHtml": "un cloud <span class=\"sc-underline\">stupide</span><br/>fait par une seule personne<br/>avec une <em>migraine</em>.",
-    "lede": "les fichiers passent par anubis, puis par des trucs cloudflare, puis atterrissent sur un raspberry pi posé sur mon bureau. d'une manière ou d'une autre, ils reviennent. c'est tout le concept. pas généré par IA (en général).",
+    "lede": "files go through some cloudflare stuff, then land on a real debian server i run myself. somehow they come back. that's the whole pitch. not AI-generated (mostly).",
     "waitlistEyebrow": "vérifier + s'inscrire",
     "joinWaitlist": "Rejoindre la liste d'attente",
     "ctaNoteReady": "c'est bon, t'es prêt >:DD",
@@ -30,23 +30,19 @@
     "eyebrow": "COMMENT ÇA (VA) MARCHER",
     "heading": "le fichier passe par plein de tuyaux.",
     "lede": "rien ici n'est en production pour le moment. c'est ce que je suis en train de construire.",
-    "foot": "l'hébergement de serveurs de jeu, c'est quasiment pareil, sauf qu'il n'y a pas anubis et ça utilise pterodactyl. je vais peut-être remplacer pterodactyl par un truc que j'aurai écrit moi-même, j'ai pas décidé.",
+    "foot": "game-server hosting is basically the same, except it uses pterodactyl. might swap pterodactyl for something i wrote myself, haven't decided.",
     "nodes": {
       "you": {
         "label": "toi",
         "sub": "upload un fichier"
-      },
-      "anubis": {
-        "label": "anubis",
-        "sub": "t'es un scraper ?"
       },
       "cf": {
         "label": "cloudflare",
         "sub": "des trucs cloudflare"
       },
       "pi": {
-        "label": "raspberry pi",
-        "sub": "posé sur mon bureau"
+        "label": "debian server",
+        "sub": "a real one this time"
       },
       "back": {
         "label": "retour vers toi",
@@ -99,7 +95,7 @@
   },
   "footer": {
     "col1Eyebrow": "SILLYCAT.CLOUD",
-    "col1Body": "fait à coups de migraines par une seule personne. hébergé sur un raspberry pi posé sur un bureau.",
+    "col1Body": "made with headaches by one person. hosted on a real debian server.",
     "col2Eyebrow": "LIENS",
     "col2Github": "github",
     "col2Discord": "discord",
